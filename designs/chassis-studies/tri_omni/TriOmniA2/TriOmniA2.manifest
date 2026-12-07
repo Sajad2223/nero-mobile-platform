@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "id": "b10221a3-53bf-43db-84a6-538ee3e42210",
+  "author": "UGV chassis project",
+  "description": {
+    "": "Import the A2 lightweight chassis and the full-reach and service arm poses."
+  },
+  "version": "1.0.0",
+  "runOnStartup": false,
+  "supportedOS": "mac|windows",
+  "editEnabled": true
+}

@@ -1,0 +1,11 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "id": "431168fa-88bf-4c64-9edb-b69d48a77ce0",
+  "author": "UGV chassis project",
+  "description": {"": "Build the detailed Rev 03 NERO UGV prototype in a new design; export local F3D and STEP. Read the fabrication packet hold points."},
+  "version": "3.0.0",
+  "runOnStartup": false,
+  "supportedOS": "mac|windows",
+  "editEnabled": true
+}
